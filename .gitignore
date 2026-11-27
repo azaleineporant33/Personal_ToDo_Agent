@@ -1,0 +1,11 @@
+# Local config & runtime logs (never commit)
+config.json
+journal.jsonl
+
+# Python cache & macOS metadata
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated artifacts inside test_vault
+test_vault/Agent/

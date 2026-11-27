@@ -1,0 +1,16 @@
+{
+  "vault_path": "./test_vault",
+  "journal_path": "./journal.jsonl",
+  "desktop_path": "~/Desktop",
+  "pin_file": "Today.md",
+  "todo_sources": [
+    "Today.md",
+    "论文",
+    "Agent/Drafts"
+  ],
+  "todo_days": null,
+  "share_desktop_names": false,
+  "gemini_model": "gemini-2.5-flash",
+  "dry_open": false,
+  "use_fake_model": false
+}
